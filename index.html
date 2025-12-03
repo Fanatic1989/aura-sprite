@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>AURA Sprite 2.0</title>
+<style>
+/* Basic reset */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html,body { height: 100%; }
+
+/* Page visuals */
+body {
+  margin: 0;
+  font-family: Inter, Arial, sans-serif;
+  background: #0b0014;
+  color: #f5f5ff;
+}
+
+/* Hero / background */
+.hero {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 48px 20px;
+  overflow: hidden;
+}
+.bg-img {
+  position: absolute;
+  inset: 0;
+  background-image: url('aura_bg.png');
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  opacity: 0.25;
+  filter: saturate(110%);
+  transform: scale(0.8); /* Reduced size */
+  z-index: 1;
+  pointer-events: none;
+}
+
+/* Content card */
+.card {
+  position: relative;
+  z-index: 5;
+  max-width: 980px;
+  width: 100%;
+  background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+  border-radius: 16px;
+  padding: 40px;
+  box-shadow: 0 20px 60px rgba(12,4,30,0.6);
+  backdrop-filter: blur(6px);
+}
+
+/* Title */
+.title {
+  font-size: 42px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  color: #ffffff;
+}
+.subtitle {
+  margin-top: 10px;
+  color: #dcd6ff;
+  font-size: 16px;
+  opacity: 0.95;
+}
+
+/* Mascot and tagline */
+.mascot-row {
+  display: flex;
+  gap: 24px;
+  align-items: center;
+  justify-content: center;
+  margin-top: 22px;
+}
+.mascot {
+  width: 140px;
+  height: 140px;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 14px 40px rgba(140,84,255,0.12);
+}
+
+/* Sections */
+.section {
+  margin-top: 28px;
+  text-align: left;
+  color: #e9e9ff;
+}
+.section h3 {
+  font-size: 20px;
+  margin-bottom: 8px;
+  color: #fff;
+}
+.section p {
+  color: #d6d2ff;
+  line-height: 1.6;
+  font-size: 15px;
+}
+
+/* Social links */
+.socials {
+  margin-top: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.socials a {
+  display: inline-block;
+  padding: 10px 16px;
+  border-radius: 10px;
+  text-decoration: none;
+  color: #0b0014;
+  background: linear-gradient(90deg,#7b2ff7,#f107a3);
+  font-weight: 700;
+  transition: transform .12s ease, opacity .12s;
+}
+.socials a:hover { transform: translateY(-4px); opacity: 0.95; }
+
+/* Disclaimer & footer */
+.disclaimer {
+  margin-top: 20px;
+  font-size: 13px;
+  color: #cfcbe6;
+  opacity: 0.95;
+}
+.footer {
+  margin-top: 28px;
+  font-size: 13px;
+  color: #bfbad0;
+  text-align: center;
+  opacity: 0.9;
+}
+
+/* Responsive */
+@media (max-width: 720px) {
+  .mascot-row { flex-direction: column; }
+  .mascot { width: 120px; height: 120px; }
+  .title { font-size: 32px; }
+}
+</style>
+</head>
+<body>
+  <div class="hero">
+    <div class="bg-img" aria-hidden="true"></div>
+
+    <div class="card" role="main">
+      <div style="text-align:center">
+        <div class="title">Aura Sprite</div>
+        <div class="subtitle">The community-powered meme token with cosmic vibes.</div>
+
+        <div class="mascot-row" style="justify-content:center;">
+          <div class="mascot"><img src="aura_bg.png" alt="Aura Sprite Mascot" style="width:100%;height:100%;object-fit:cover;"/></div>
+          <div style="max-width:540px;text-align:left;">
+            <div style="font-weight:800;font-size:18px;color:#fff;">Aura Sprite Mascot</div>
+            <div style="margin-top:6px;color:#e8e4ff;font-size:16px;">The Next Big Meme Energy</div>
+            <div style="margin-top:8px;color:#d6d2ff;">Fun. Viral. Transparent. Driven by the community.</div>
+          </div>
+        </div>
+
+        <div class="section">
+          <h3>About Aura Sprite</h3>
+          <p>Aura Sprite is a playful, community-fueled meme token built for virality, vibes, and long-term momentum. No promises, no guarantees — just pure meme magic.</p>
+        </div>
+
+        <div class="section">
+          <h3>Join the Community</h3>
+          <div class="socials">
+            <a href="https://www.tiktok.com/@aurasprite?is_from_webapp=1&sender_device=pc" target="_blank" rel="noopener">TikTok</a>
+            <a href="https://x.com/aurasprite2?t=Y2E46rWJnAPr224xR_dA0g&s=09" target="_blank" rel="noopener">X (Twitter)</a>
+            <a href="https://t.me/+ZbQQn2F6iFwyYTBh" target="_blank" rel="noopener">Telegram</a>
+            <a href="https://discord.gg/9kujhRxmft" target="_blank" rel="noopener">Discord</a>
+          </div>
+        </div>
+
+        <div class="section disclaimer">
+          <h3>Disclaimer</h3>
+          <p>Meme tokens are highly volatile and carry financial risk. Aura Sprite is not financial advice, a security, or an investment product. Always do your own research.</p>
+        </div>
+
+        <div class="footer">© 2026 Aura Sprite. For entertainment only.</div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
